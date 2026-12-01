@@ -1,0 +1,1 @@
+Kartenskripte aus Forge (https://github.com/Card-Forge/forge), GPL-3.0. Aufbereitet für TCG Multiversum.
